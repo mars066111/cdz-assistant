@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111827">
+  <title>ЦДЗ Assistant</title>
+  <link rel="stylesheet" href="/assets/style.css">
+  <script src="https://telegram.org/js/telegram-web-app.js"></script>
+</head>
+<body>
+  <main class="shell">
+    <header class="top">
+      <div class="mark">У</div>
+      <div>
+        <p class="eyebrow">ТВОЙ УЧЕБНЫЙ ПОМОЩНИК</p>
+        <h1>ЦДЗ Assistant</h1>
+      </div>
+    </header>
+    <section class="hero">
+      <span class="pill">Учись с пониманием</span>
+      <h2>Разберём задание<br><span>по шагам.</span></h2>
+      <p>Добавь условие задания — помощник поможет разобраться в теме и составить план решения.</p>
+    </section>
+    <section class="panel">
+      <label for="task">Условие задания</label>
+      <textarea id="task" rows="6" placeholder="Вставь сюда текст задания…"></textarea>
+      <button id="send">Разобрать задание <span>→</span></button>
+      <p class="hint">Проверяй решение и отправляй работу самостоятельно.</p>
+    </section>
+    <section id="result" class="result" hidden aria-live="polite"></section>
+    <footer>Версия 0.1 · Учебный режим</footer>
+  </main>
+  <script src="/assets/app.js"></script>
+</body>
+</html>
